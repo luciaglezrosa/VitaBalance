@@ -1,0 +1,3 @@
+# Alimentación equilibrada — síntesis educativa NHS
+Fuente: https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+La variedad a lo largo del día o la semana es más importante que reproducir exactamente las proporciones en cada comida. Incluir frutas, verduras, alimentos ricos en fibra, fuentes de proteína y grasas insaturadas. Beber líquidos regularmente. No todos los usuarios necesitan comer lo mismo ni las mismas cantidades. Las necesidades clínicas y las alergias requieren atención individualizada. No se garantiza que un menú generado cubra todas las necesidades nutricionales.
